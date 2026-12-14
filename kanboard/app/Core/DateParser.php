@@ -202,16 +202,19 @@ class DateParser extends Base
     {
         $date = DateTime::createFromFormat($format, $value);
 
-        if ($date !== false) {
-            $errors = DateTime::getLastErrors();
-            if ($errors === false ||
-                $errors['error_count'] === 0 && $errors['warning_count'] === 0) {
-                $timestamp = $date->getTimestamp();
-                return $timestamp > 0 ? $timestamp : 0;
-            }
+        if ($date === false) {
+            return 0;
         }
 
-        return 0;
+        $errors = DateTime::getLastErrors();
+        if (
+            $errors !== false &&
+            ($errors['error_count'] !== 0 || $errors['warning_count'] !== 0)
+        ) {
+            return 0;
+        }
+
+        return max(0, $date->getTimestamp());
     }
 
     /**
@@ -291,12 +294,10 @@ class DateParser extends Base
     public function format(array $values, array $fields, $format)
     {
         foreach ($fields as $field) {
-            if (! empty($values[$field])) {
-                if (ctype_digit((string) $values[$field])) {
-                    $values[$field] = date($format, $values[$field]);
-                }
-            } else {
+            if (empty($values[$field])) {
                 $values[$field] = '';
+            } elseif (ctype_digit((string) $values[$field])) {
+                $values[$field] = date($format, $values[$field]);
             }
         }
 
