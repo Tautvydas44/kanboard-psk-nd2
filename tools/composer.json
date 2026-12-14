@@ -1,0 +1,9 @@
+{
+  "name":"psk/nd-tools",
+  "require":{
+    "phpmetrics/phpmetrics":"^2.9",
+    "phpmd/phpmd":"^3.0",
+    "squizlabs/php_codesniffer":"4.0.4",
+    "tomasvotruba/cognitive-complexity":"1.3.0"
+  }
+}

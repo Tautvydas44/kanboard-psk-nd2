@@ -1,0 +1,10 @@
+*
+!tools/
+tools/*
+!tools/composer.phar
+!tools/composer.json
+!tools/composer.lock
+!kanboard/
+kanboard/*
+!kanboard/composer.json
+!kanboard/composer.lock

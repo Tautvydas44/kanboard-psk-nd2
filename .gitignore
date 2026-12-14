@@ -1,0 +1,5 @@
+.DS_Store
+/rezultatai/
+/tools/composer.phar
+*.docx
+*.pdf
