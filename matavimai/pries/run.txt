@@ -1,0 +1,38 @@
+PHP 8.4.28 (cli) (built: Nov 20 2026 02:30:25) (NTS)
+Kanboard CLI
+pdepend/pdepend 3.1.0
+phpmetrics/phpmetrics v2.12.0
+phpmd/phpmd 3.0.0
+squizlabs/php_codesniffer 4.0.4
+tomasvotruba/cognitive-complexity 1.3.0
+nikic/php-parser v5.10.0
+PCOV 1.0.12
+PHPUnit: datos ir laiko testai
+PHPUnit 12.5.23 by Sebastian Bergmann and contributors.
+
+Runtime:       PHP 8.4.28 with PCOV 1.0.12
+Configuration: /work/tests/nd.xml
+
+Time: 00:06.800, Memory: 46.00 MB
+
+OK (29 tests, 125 assertions)
+
+Generating code coverage report in Clover XML format ... done [00:00.001]
+
+
+Code Coverage Report:
+  2026-12-14 17:35:31
+
+ Summary:
+  Classes: 50.00% (1/2)
+  Methods: 92.59% (25/27)
+  Lines:   93.81% (106/113)
+
+Kanboard\Core\DateParser
+  Methods: 100.00% (18/18)   Lines: 100.00% ( 76/ 76)
+Kanboard\Helper\DateHelper
+  Methods:  77.78% ( 7/ 9)   Lines:  81.08% ( 30/ 37)
+PDepend, Cognitive Complexity, PhpMetrics
+PHPMD, PHP_CodeSniffer (PSR-12)
+Time: 58ms; Memory: 6MB
+Time: 57ms; Memory: 6MB

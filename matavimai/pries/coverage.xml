@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coverage generated="1797269731">
+  <project timestamp="1797269731" name="Clover Coverage">
+    <package name="Kanboard\Core">
+      <file name="/work/app/Core/DateParser.php">
+        <class name="Kanboard\Core\DateParser" namespace="Kanboard\Core">
+          <metrics complexity="38" methods="18" coveredmethods="18" conditionals="0" coveredconditionals="0" statements="76" coveredstatements="76" elements="94" coveredelements="94"/>
+        </class>
+        <line num="24" type="method" name="getUserDateFormat" visibility="public" complexity="1" crap="1" count="13"/>
+        <line num="26" type="stmt" count="13"/>
+        <line num="35" type="method" name="getUserDateTimeFormat" visibility="public" complexity="1" crap="1" count="11"/>
+        <line num="37" type="stmt" count="11"/>
+        <line num="46" type="method" name="getUserTimeFormat" visibility="public" complexity="1" crap="1" count="11"/>
+        <line num="48" type="stmt" count="11"/>
+        <line num="57" type="method" name="getTimeFormats" visibility="public" complexity="1" crap="1" count="5"/>
+        <line num="59" type="stmt" count="5"/>
+        <line num="60" type="stmt" count="5"/>
+        <line num="61" type="stmt" count="5"/>
+        <line num="62" type="stmt" count="5"/>
+        <line num="72" type="method" name="getDateFormats" visibility="public" complexity="2" crap="2" count="6"/>
+        <line num="74" type="stmt" count="6"/>
+        <line num="75" type="stmt" count="6"/>
+        <line num="76" type="stmt" count="6"/>
+        <line num="78" type="stmt" count="6"/>
+        <line num="79" type="stmt" count="6"/>
+        <line num="80" type="stmt" count="6"/>
+        <line num="81" type="stmt" count="6"/>
+        <line num="83" type="stmt" count="6"/>
+        <line num="84" type="stmt" count="6"/>
+        <line num="85" type="stmt" count="6"/>
+        <line num="86" type="stmt" count="6"/>
+        <line num="87" type="stmt" count="6"/>
+        <line num="88" type="stmt" count="6"/>
+        <line num="90" type="stmt" count="6"/>
+        <line num="91" type="stmt" count="5"/>
+        <line num="93" type="stmt" count="6"/>
+        <line num="96" type="stmt" count="6"/>
+        <line num="106" type="method" name="getDateTimeFormats" visibility="public" complexity="3" crap="3" count="4"/>
+        <line num="108" type="stmt" count="4"/>
+        <line num="109" type="stmt" count="4"/>
+        <line num="110" type="stmt" count="4"/>
+        <line num="112" type="stmt" count="4"/>
+        <line num="113" type="stmt" count="4"/>
+        <line num="114" type="stmt" count="4"/>
+        <line num="118" type="stmt" count="4"/>
+        <line num="128" type="method" name="getAllDateFormats" visibility="public" complexity="1" crap="1" count="2"/>
+        <line num="130" type="stmt" count="2"/>
+        <line num="140" type="method" name="getAvailableFormats" visibility="public" complexity="2" crap="2" count="1"/>
+        <line num="142" type="stmt" count="1"/>
+        <line num="144" type="stmt" count="1"/>
+        <line num="145" type="stmt" count="1"/>
+        <line num="148" type="stmt" count="1"/>
+        <line num="157" type="method" name="getParserFormats" visibility="public" complexity="1" crap="1" count="6"/>
+        <line num="159" type="stmt" count="6"/>
+        <line num="160" type="stmt" count="6"/>
+        <line num="161" type="stmt" count="6"/>
+        <line num="162" type="stmt" count="6"/>
+        <line num="163" type="stmt" count="6"/>
+        <line num="164" type="stmt" count="6"/>
+        <line num="165" type="stmt" count="6"/>
+        <line num="166" type="stmt" count="6"/>
+        <line num="176" type="method" name="getTimestamp" visibility="public" complexity="4" crap="4" count="6"/>
+        <line num="178" type="stmt" count="6"/>
+        <line num="179" type="stmt" count="1"/>
+        <line num="182" type="stmt" count="6"/>
+        <line num="183" type="stmt" count="6"/>
+        <line num="185" type="stmt" count="6"/>
+        <line num="186" type="stmt" count="6"/>
+        <line num="190" type="stmt" count="1"/>
+        <line num="201" type="method" name="getValidDate" visibility="private" complexity="6" crap="6" count="6"/>
+        <line num="203" type="stmt" count="6"/>
+        <line num="205" type="stmt" count="6"/>
+        <line num="206" type="stmt" count="6"/>
+        <line num="207" type="stmt" count="6"/>
+        <line num="208" type="stmt" count="6"/>
+        <line num="209" type="stmt" count="6"/>
+        <line num="210" type="stmt" count="6"/>
+        <line num="214" type="stmt" count="6"/>
+        <line num="226" type="method" name="withinDateRange" visibility="public" complexity="2" crap="2" count="1"/>
+        <line num="228" type="stmt" count="1"/>
+        <line num="240" type="method" name="getHours" visibility="public" complexity="1" crap="1" count="1"/>
+        <line num="242" type="stmt" count="1"/>
+        <line num="243" type="stmt" count="1"/>
+        <line num="253" type="method" name="getIsoDate" visibility="public" complexity="1" crap="1" count="1"/>
+        <line num="255" type="stmt" count="1"/>
+        <line num="265" type="method" name="getTimestampFromIsoFormat" visibility="public" complexity="2" crap="2" count="1"/>
+        <line num="267" type="stmt" count="1"/>
+        <line num="277" type="method" name="removeTimeFromTimestamp" visibility="public" complexity="1" crap="1" count="3"/>
+        <line num="279" type="stmt" count="3"/>
+        <line num="291" type="method" name="format" visibility="public" complexity="4" crap="4" count="2"/>
+        <line num="293" type="stmt" count="2"/>
+        <line num="294" type="stmt" count="2"/>
+        <line num="295" type="stmt" count="2"/>
+        <line num="296" type="stmt" count="2"/>
+        <line num="299" type="stmt" count="1"/>
+        <line num="303" type="stmt" count="2"/>
+        <line num="315" type="method" name="convert" visibility="public" complexity="4" crap="4" count="1"/>
+        <line num="317" type="stmt" count="1"/>
+        <line num="318" type="stmt" count="1"/>
+        <line num="319" type="stmt" count="1"/>
+        <line num="320" type="stmt" count="1"/>
+        <line num="324" type="stmt" count="1"/>
+        <metrics loc="327" ncloc="191" classes="1" methods="18" coveredmethods="18" conditionals="0" coveredconditionals="0" statements="76" coveredstatements="76" elements="94" coveredelements="94"/>
+      </file>
+    </package>
+    <package name="Kanboard\Helper">
+      <file name="/work/app/Helper/DateHelper.php">
+        <class name="Kanboard\Helper\DateHelper" namespace="Kanboard\Helper">
+          <metrics complexity="20" methods="9" coveredmethods="7" conditionals="0" coveredconditionals="0" statements="37" coveredstatements="30" elements="46" coveredelements="37"/>
+        </class>
+        <line num="23" type="method" name="time" visibility="public" complexity="1" crap="1" count="1"/>
+        <line num="25" type="stmt" count="1"/>
+        <line num="35" type="method" name="date" visibility="public" complexity="3" crap="3" count="2"/>
+        <line num="37" type="stmt" count="2"/>
+        <line num="38" type="stmt" count="2"/>
+        <line num="41" type="stmt" count="2"/>
+        <line num="42" type="stmt" count="2"/>
+        <line num="45" type="stmt" count="2"/>
+        <line num="55" type="method" name="datetime" visibility="public" complexity="1" crap="1" count="1"/>
+        <line num="57" type="stmt" count="1"/>
+        <line num="67" type="method" name="duration" visibility="public" complexity="2" crap="6" count="0"/>
+        <line num="69" type="stmt" count="0"/>
+        <line num="70" type="stmt" count="0"/>
+        <line num="73" type="stmt" count="0"/>
+        <line num="74" type="stmt" count="0"/>
+        <line num="76" type="stmt" count="0"/>
+        <line num="77" type="stmt" count="0"/>
+        <line num="87" type="method" name="durationHours" visibility="public" complexity="1" crap="2" count="0"/>
+        <line num="89" type="stmt" count="0"/>
+        <line num="101" type="method" name="age" visibility="public" complexity="6" crap="6" count="3"/>
+        <line num="103" type="stmt" count="3"/>
+        <line num="104" type="stmt" count="1"/>
+        <line num="107" type="stmt" count="3"/>
+        <line num="109" type="stmt" count="3"/>
+        <line num="110" type="stmt" count="2"/>
+        <line num="112" type="stmt" count="3"/>
+        <line num="113" type="stmt" count="2"/>
+        <line num="114" type="stmt" count="3"/>
+        <line num="115" type="stmt" count="2"/>
+        <line num="116" type="stmt" count="3"/>
+        <line num="117" type="stmt" count="3"/>
+        <line num="120" type="stmt" count="2"/>
+        <line num="129" type="method" name="getDayHours" visibility="public" complexity="3" crap="3" count="1"/>
+        <line num="131" type="stmt" count="1"/>
+        <line num="133" type="stmt" count="1"/>
+        <line num="134" type="stmt" count="1"/>
+        <line num="135" type="stmt" count="1"/>
+        <line num="136" type="stmt" count="1"/>
+        <line num="140" type="stmt" count="1"/>
+        <line num="149" type="method" name="getWeekDays" visibility="public" complexity="2" crap="2" count="1"/>
+        <line num="151" type="stmt" count="1"/>
+        <line num="153" type="stmt" count="1"/>
+        <line num="154" type="stmt" count="1"/>
+        <line num="157" type="stmt" count="1"/>
+        <line num="167" type="method" name="getWeekDay" visibility="public" complexity="1" crap="1" count="2"/>
+        <line num="169" type="stmt" count="2"/>
+        <metrics loc="172" ncloc="103" classes="1" methods="9" coveredmethods="7" conditionals="0" coveredconditionals="0" statements="37" coveredstatements="30" elements="46" coveredelements="37"/>
+      </file>
+    </package>
+    <metrics files="2" loc="499" ncloc="294" classes="2" methods="27" coveredmethods="25" conditionals="0" coveredconditionals="0" statements="113" coveredstatements="106" elements="140" coveredelements="131"/>
+  </project>
+</coverage>

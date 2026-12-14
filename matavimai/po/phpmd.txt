@@ -1,0 +1,9 @@
+/work/app/Core/DateParser.php:72   BooleanArgumentFlag  The method getDateFormats has a boolean flag argument $iso, which is a certain sign of a Single Responsibility Principle violation.
+/work/app/Core/DateParser.php:92   ElseExpression       The method getDateFormats uses an else expression. Else clauses are basically not necessary and you can simplify the code by not using them.
+/work/app/Core/DateParser.php:106  BooleanArgumentFlag  The method getDateTimeFormats has a boolean flag argument $iso, which is a certain sign of a Single Responsibility Principle violation.
+/work/app/Core/DateParser.php:128  BooleanArgumentFlag  The method getAllDateFormats has a boolean flag argument $iso, which is a certain sign of a Single Responsibility Principle violation.
+/work/app/Core/DateParser.php:203  StaticAccess         Avoid using static access to class '\DateTime' in method 'getValidDate'.
+/work/app/Core/DateParser.php:209  StaticAccess         Avoid using static access to class '\DateTime' in method 'getValidDate'.
+/work/app/Core/DateParser.php:243  ShortVariable        Avoid variables with short names like $d1. Configured minimum length is 3.
+/work/app/Core/DateParser.php:243  ShortVariable        Avoid variables with short names like $d2. Configured minimum length is 3.
+/work/app/Core/DateParser.php:316  BooleanArgumentFlag  The method convert has a boolean flag argument $keep_time, which is a certain sign of a Single Responsibility Principle violation.

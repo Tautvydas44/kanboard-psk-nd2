@@ -1,0 +1,51 @@
+................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................Executing system analyzes...
+
+[2KExecuting composer analyzes, requesting https://packagist.org...
+
+[2KLOC
+    Lines of code                               45535
+    Logical lines of code                       24434
+    Comment lines of code                       21102
+    Average volume                              410.99
+    Average comment weight                      39.74
+    Average intelligent content                 39.74
+    Logical lines of code by class              40
+    Logical lines of code by method             9
+Object oriented programming
+    Classes                                     613
+    Interface                                   23
+    Methods                                     2705
+    Methods by class                            4.41
+    Lack of cohesion of methods                 1.78
+
+Coupling
+    Average afferent coupling                   1.57
+    Average efferent coupling                   2.37
+    Average instability                         0.76
+    Depth of Inheritance Tree                   1.18
+
+Package
+    Packages                                    74
+    Average classes per package                 8.59
+    Average distance                            0.18
+    Average incoming class dependencies         7.57
+    Average outgoing class dependencies         7.66
+    Average incoming package dependencies       2.27
+    Average outgoing package dependencies       3.47
+Complexity
+    Average Cyclomatic complexity by class      5.31
+    Average Weighted method count by class      8.72
+    Average Relative system complexity          143.37
+    Average Difficulty                          7.34
+
+Bugs
+    Average bugs by class                       0.14
+    Average defects by class (Kan)              0.43
+Violations
+    Critical                                    0
+    Error                                       16
+    Warning                                     85
+    Information                                 10
+
+
+[32mDone[0m

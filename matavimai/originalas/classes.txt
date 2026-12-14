@@ -1,0 +1,51 @@
+..Executing system analyzes...
+
+[2KExecuting composer analyzes, requesting https://packagist.org...
+
+[2KLOC
+    Lines of code                               411
+    Logical lines of code                       206
+    Comment lines of code                       205
+    Average volume                              1126.99
+    Average comment weight                      44.26
+    Average intelligent content                 44.26
+    Logical lines of code by class              103
+    Logical lines of code by method             8
+Object oriented programming
+    Classes                                     2
+    Interface                                   0
+    Methods                                     27
+    Methods by class                            13.5
+    Lack of cohesion of methods                 5.5
+
+Coupling
+    Average afferent coupling                   0
+    Average efferent coupling                   2
+    Average instability                         1
+    Depth of Inheritance Tree                   2
+
+Package
+    Packages                                    2
+    Average classes per package                 1
+    Average distance                            0
+    Average incoming class dependencies         0
+    Average outgoing class dependencies         2
+    Average incoming package dependencies       0
+    Average outgoing package dependencies       2
+Complexity
+    Average Cyclomatic complexity by class      16.5
+    Average Weighted method count by class      29
+    Average Relative system complexity          142.48
+    Average Difficulty                          16.99
+
+Bugs
+    Average bugs by class                       0.38
+    Average defects by class (Kan)              1.67
+Violations
+    Critical                                    0
+    Error                                       1
+    Warning                                     1
+    Information                                 0
+
+
+[32mDone[0m

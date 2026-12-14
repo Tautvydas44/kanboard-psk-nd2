@@ -1,0 +1,44 @@
+PDepend 3.0.0
+
+Parsing 2 source files:
+..                                                               2
+
+Calculating Cyclomatic Complexity metrics:
+.                                                               33
+
+Calculating Node Loc metrics:
+.                                                               33
+
+Calculating NPath Complexity metrics:
+.                                                               33
+
+Calculating Inheritance metrics:
+                                                                 4
+
+Calculating Node Count metrics:
+.                                                               31
+
+Calculating Hierarchy metrics:
+.                                                               31
+
+Calculating Code Rank metrics:
+                                                                 5
+
+Calculating Coupling metrics:
+.                                                               35
+
+Calculating Class Level metrics:
+.                                                               32
+
+Calculating Cohesion metrics:
+...                                                             64
+
+Calculating Halstead metrics:
+.                                                               35
+
+Calculating Maintainability Index metrics:
+.                                                               35
+
+Generating pdepend log files, this may take a moment.
+
+Time: 0:00:00; Memory: 4.00Mb

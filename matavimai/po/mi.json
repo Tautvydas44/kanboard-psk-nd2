@@ -1,0 +1,376 @@
+{
+    "Kanboard\\Core\\DateParser": {
+        "name": "Kanboard\\Core\\DateParser",
+        "interface": false,
+        "abstract": false,
+        "final": false,
+        "methods": [
+            {
+                "name": "getUserDateFormat",
+                "role": null,
+                "public": true,
+                "private": false,
+                "_type": "Hal\\Metric\\FunctionMetric"
+            },
+            {
+                "name": "getUserDateTimeFormat",
+                "role": null,
+                "public": true,
+                "private": false,
+                "_type": "Hal\\Metric\\FunctionMetric"
+            },
+            {
+                "name": "getUserTimeFormat",
+                "role": null,
+                "public": true,
+                "private": false,
+                "_type": "Hal\\Metric\\FunctionMetric"
+            },
+            {
+                "name": "getTimeFormats",
+                "role": null,
+                "public": true,
+                "private": false,
+                "_type": "Hal\\Metric\\FunctionMetric"
+            },
+            {
+                "name": "getDateFormats",
+                "role": null,
+                "public": true,
+                "private": false,
+                "_type": "Hal\\Metric\\FunctionMetric"
+            },
+            {
+                "name": "getDateTimeFormats",
+                "role": null,
+                "public": true,
+                "private": false,
+                "_type": "Hal\\Metric\\FunctionMetric"
+            },
+            {
+                "name": "getAllDateFormats",
+                "role": null,
+                "public": true,
+                "private": false,
+                "_type": "Hal\\Metric\\FunctionMetric"
+            },
+            {
+                "name": "getAvailableFormats",
+                "role": null,
+                "public": true,
+                "private": false,
+                "_type": "Hal\\Metric\\FunctionMetric"
+            },
+            {
+                "name": "getParserFormats",
+                "role": null,
+                "public": true,
+                "private": false,
+                "_type": "Hal\\Metric\\FunctionMetric"
+            },
+            {
+                "name": "getTimestamp",
+                "role": null,
+                "public": true,
+                "private": false,
+                "_type": "Hal\\Metric\\FunctionMetric"
+            },
+            {
+                "name": "getValidDate",
+                "role": null,
+                "public": false,
+                "private": true,
+                "_type": "Hal\\Metric\\FunctionMetric"
+            },
+            {
+                "name": "withinDateRange",
+                "role": null,
+                "public": true,
+                "private": false,
+                "_type": "Hal\\Metric\\FunctionMetric"
+            },
+            {
+                "name": "getHours",
+                "role": null,
+                "public": true,
+                "private": false,
+                "_type": "Hal\\Metric\\FunctionMetric"
+            },
+            {
+                "name": "getIsoDate",
+                "role": null,
+                "public": true,
+                "private": false,
+                "_type": "Hal\\Metric\\FunctionMetric"
+            },
+            {
+                "name": "getTimestampFromIsoFormat",
+                "role": null,
+                "public": true,
+                "private": false,
+                "_type": "Hal\\Metric\\FunctionMetric"
+            },
+            {
+                "name": "removeTimeFromTimestamp",
+                "role": null,
+                "public": true,
+                "private": false,
+                "_type": "Hal\\Metric\\FunctionMetric"
+            },
+            {
+                "name": "format",
+                "role": null,
+                "public": true,
+                "private": false,
+                "_type": "Hal\\Metric\\FunctionMetric"
+            },
+            {
+                "name": "convert",
+                "role": null,
+                "public": true,
+                "private": false,
+                "_type": "Hal\\Metric\\FunctionMetric"
+            }
+        ],
+        "nbMethodsIncludingGettersSetters": 18,
+        "nbMethods": 18,
+        "nbMethodsPrivate": 1,
+        "nbMethodsPublic": 17,
+        "nbMethodsGetter": 0,
+        "nbMethodsSetters": 0,
+        "wmc": 37,
+        "ccn": 20,
+        "ccnMethodMax": 5,
+        "externals": [
+            "Kanboard\\Core\\Base",
+            "DateTime",
+            "DateTime",
+            "DateTime",
+            "DateTime",
+            "DateTime",
+            "DateTime",
+            "DateTime"
+        ],
+        "parents": [
+            "Kanboard\\Core\\Base"
+        ],
+        "implements": [],
+        "lcom": 5,
+        "length": 236,
+        "vocabulary": 58,
+        "volume": 1382.48,
+        "difficulty": 22.3,
+        "effort": 30835.39,
+        "level": 0.04,
+        "bugs": 0.46,
+        "time": 1713,
+        "intelligentContent": 61.98,
+        "number_operators": 65,
+        "number_operands": 171,
+        "number_operators_unique": 12,
+        "number_operands_unique": 46,
+        "cloc": 136,
+        "loc": 263,
+        "lloc": 127,
+        "mi": 74.3,
+        "mIwoC": 29.43,
+        "commentWeight": 44.87,
+        "kanDefect": 2.02,
+        "relativeStructuralComplexity": 256,
+        "relativeDataComplexity": 1.36,
+        "relativeSystemComplexity": 257.36,
+        "totalStructuralComplexity": 4608,
+        "totalDataComplexity": 24.53,
+        "totalSystemComplexity": 4632.53,
+        "package": " core\\",
+        "pageRank": 0.5,
+        "afferentCoupling": 0,
+        "efferentCoupling": 2,
+        "instability": 1,
+        "violations": {},
+        "_type": "Hal\\Metric\\ClassMetric"
+    },
+    " core\\": {
+        "name": " core\\",
+        "classes": [
+            "Kanboard\\Core\\DateParser"
+        ],
+        "outgoing_class_dependencies": [
+            "Kanboard\\Core\\Base",
+            "DateTime"
+        ],
+        "outgoing_package_dependencies": [
+            "Kanboard\\Core\\",
+            "\\"
+        ],
+        "abstraction": 0,
+        "instability": 1,
+        "dependent_instabilities": [],
+        "distance": 0,
+        "normalized_distance": 0,
+        "violations": {},
+        "_type": "Hal\\Metric\\PackageMetric"
+    },
+    "Kanboard\\Helper\\DateHelper": {
+        "name": "Kanboard\\Helper\\DateHelper",
+        "interface": false,
+        "abstract": false,
+        "final": false,
+        "methods": [
+            {
+                "name": "time",
+                "role": null,
+                "public": true,
+                "private": false,
+                "_type": "Hal\\Metric\\FunctionMetric"
+            },
+            {
+                "name": "date",
+                "role": null,
+                "public": true,
+                "private": false,
+                "_type": "Hal\\Metric\\FunctionMetric"
+            },
+            {
+                "name": "datetime",
+                "role": null,
+                "public": true,
+                "private": false,
+                "_type": "Hal\\Metric\\FunctionMetric"
+            },
+            {
+                "name": "duration",
+                "role": null,
+                "public": true,
+                "private": false,
+                "_type": "Hal\\Metric\\FunctionMetric"
+            },
+            {
+                "name": "durationHours",
+                "role": null,
+                "public": true,
+                "private": false,
+                "_type": "Hal\\Metric\\FunctionMetric"
+            },
+            {
+                "name": "age",
+                "role": null,
+                "public": true,
+                "private": false,
+                "_type": "Hal\\Metric\\FunctionMetric"
+            },
+            {
+                "name": "getDayHours",
+                "role": null,
+                "public": true,
+                "private": false,
+                "_type": "Hal\\Metric\\FunctionMetric"
+            },
+            {
+                "name": "getWeekDays",
+                "role": null,
+                "public": true,
+                "private": false,
+                "_type": "Hal\\Metric\\FunctionMetric"
+            },
+            {
+                "name": "getWeekDay",
+                "role": null,
+                "public": true,
+                "private": false,
+                "_type": "Hal\\Metric\\FunctionMetric"
+            }
+        ],
+        "nbMethodsIncludingGettersSetters": 9,
+        "nbMethods": 9,
+        "nbMethodsPrivate": 0,
+        "nbMethodsPublic": 9,
+        "nbMethodsGetter": 0,
+        "nbMethodsSetters": 0,
+        "wmc": 20,
+        "ccn": 12,
+        "ccnMethodMax": 6,
+        "externals": [
+            "Kanboard\\Core\\Base",
+            "DateTime",
+            "DateTime"
+        ],
+        "parents": [
+            "Kanboard\\Core\\Base"
+        ],
+        "implements": [],
+        "lcom": 6,
+        "length": 136,
+        "vocabulary": 54,
+        "volume": 782.66,
+        "difficulty": 9.1,
+        "effort": 7122.25,
+        "level": 0.11,
+        "bugs": 0.26,
+        "time": 396,
+        "intelligentContent": 86.01,
+        "number_operators": 45,
+        "number_operands": 91,
+        "number_operators_unique": 9,
+        "number_operands_unique": 45,
+        "cloc": 69,
+        "loc": 149,
+        "lloc": 80,
+        "mi": 80.09,
+        "mIwoC": 36.61,
+        "commentWeight": 43.48,
+        "kanDefect": 1.33,
+        "relativeStructuralComplexity": 36,
+        "relativeDataComplexity": 2.27,
+        "relativeSystemComplexity": 38.27,
+        "totalStructuralComplexity": 324,
+        "totalDataComplexity": 20.43,
+        "totalSystemComplexity": 344.43,
+        "package": "helper\\",
+        "pageRank": 0.5,
+        "afferentCoupling": 0,
+        "efferentCoupling": 2,
+        "instability": 1,
+        "violations": {},
+        "_type": "Hal\\Metric\\ClassMetric"
+    },
+    "helper\\": {
+        "name": "helper\\",
+        "classes": [
+            "Kanboard\\Helper\\DateHelper"
+        ],
+        "outgoing_class_dependencies": [
+            "Kanboard\\Core\\Base",
+            "DateTime"
+        ],
+        "outgoing_package_dependencies": [
+            "Kanboard\\Core\\",
+            "\\"
+        ],
+        "abstraction": 0,
+        "instability": 1,
+        "dependent_instabilities": [],
+        "distance": 0,
+        "normalized_distance": 0,
+        "violations": {},
+        "_type": "Hal\\Metric\\PackageMetric"
+    },
+    "tree": {
+        "name": "tree",
+        "depthOfInheritanceTree": 2,
+        "violations": {},
+        "_type": "Hal\\Metric\\ProjectMetric"
+    },
+    "composer": {
+        "name": "composer",
+        "packages": [],
+        "packages-installed": [],
+        "violations": {},
+        "_type": "Hal\\Metric\\ProjectMetric"
+    },
+    "searches": {
+        "name": "searches",
+        "violations": {},
+        "_type": "Hal\\Metric\\SearchMetric"
+    }
+}

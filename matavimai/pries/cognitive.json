@@ -1,0 +1,33 @@
+{
+    "DateParser": {
+        "getUserDateFormat": 0,
+        "getUserDateTimeFormat": 0,
+        "getUserTimeFormat": 0,
+        "getTimeFormats": 0,
+        "getDateFormats": 2,
+        "getDateTimeFormats": 3,
+        "getAllDateFormats": 0,
+        "getAvailableFormats": 1,
+        "getParserFormats": 0,
+        "getTimestamp": 4,
+        "getValidDate": 8,
+        "withinDateRange": 1,
+        "getHours": 0,
+        "getIsoDate": 0,
+        "getTimestampFromIsoFormat": 1,
+        "removeTimeFromTimestamp": 0,
+        "format": 7,
+        "convert": 6
+    },
+    "DateHelper": {
+        "time": 0,
+        "date": 2,
+        "datetime": 0,
+        "duration": 1,
+        "durationHours": 0,
+        "age": 5,
+        "getDayHours": 3,
+        "getWeekDays": 1,
+        "getWeekDay": 0
+    }
+}

@@ -1,0 +1,11 @@
+2168cc2f4b96a0aec120feac534adf646c16240d
+Metodas                   CC  CC2  Kogn.  Eilutės  Nepasiektos
+DateParser.getValidDate    4    6      8     8/8    –
+DateParser.format          4    4      7     6/6    –
+DateHelper.age             6    6      5    12/12   –
+DateHelper.date            3    3      2     5/5    –
+4 metodai: 31/31 (100.00%)
+Kanboard\Core\DateParser mi=73.85 mIwoC=29.07 wmc=38 lcom=5 nbMethods=18
+Kanboard\Helper\DateHelper mi=80.51 mIwoC=36.77 wmc=20 lcom=6 nbMethods=9
+app/ MI, klasės su metodais: n=590, vidurkis=90.78, mediana=93.70
+PHPMD: 10 PHPCS: {'errors': 22, 'warnings': 2, 'fixable': 22}
