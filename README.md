@@ -43,6 +43,6 @@ Komanda `bash matuoti.sh dabar` įvertina dabartinį vietinį kodą. Naujausios 
 | DateHelper.age | 6 → 5 | 6 → 5 | 5 → 4 |
 | DateHelper.date | 3 → 3 | 3 → 3 | 2 → 2 |
 
-Abiem atvejais praėjo 29 pasirinkti testai ir 125 patikros. Visų keturių metodų eilučių aprėptis išliko 100 % (31/31 ir 29/29). Abiejose klasėse liko po septynias nepasiektas eilutes. „PHPMD“ pastabų sumažėjo nuo 10 iki 9, PSR-12 klaidų nuo 22 iki 18. „DateParser“ prižiūrimumo indeksas pakilo nuo 73,85 iki 74,30, „DateHelper“ sumažėjo nuo 80,51 iki 80,09. Visas programos testų rinkinys į šį matavimą neįtrauktas.
+Abiem atvejais praėjo 29 pasirinkti testai ir 125 patikros. Visų keturių metodų eilučių aprėptis išliko 100 % (31/31 ir 29/29). Prieš ir po pakeitimų dviejose klasėse iš viso liko septynios nepasiektos eilutės. Visos jos yra klasėje DateHelper. „PHPMD“ pastabų sumažėjo nuo 10 iki 9, PSR-12 klaidų nuo 22 iki 18. „DateParser“ prižiūrimumo indeksas pakilo nuo 73,85 iki 74,30, „DateHelper“ sumažėjo nuo 80,51 iki 80,09. Visas programos testų rinkinys į šį matavimą neįtrauktas.
 
 „PDepend“ skaičiuoja metodų CCN ir CCN2. „PhpMetrics“ į klasės svorį įskaičiuoja ir operatorių `??`, todėl pakeitus numatytojo laiko parinkimą klasės DateHelper svoris liko 20. Matavimams naudotas tas pats atvaizdas, įrankių versijos nurodytos [žurnale](matavimai/po/run.txt). Pakeitimai, testai, automatizavimas ir analizės tekstas parengti su „OpenAI Codex“ pagalba.
